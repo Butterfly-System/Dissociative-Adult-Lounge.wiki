@@ -1,9 +1,9 @@
-**How can we help?**
-
-*Learn About DID: [[First Person Plural]]
+# How can we help?
 
 
-Emotion Regulation Techniques & Workbooks
+## *Learn About DID: [[First Person Plural]]
+
+### Emotion Regulation Techniques & Workbooks
 1. [[Coping Skills]]
 2. [[How to Create a Toolbox]]
 3. [[Progressive Muscle Relaxation]]
@@ -25,13 +25,13 @@ Emotion Regulation Techniques & Workbooks
 	- [[Emotion Regulation DBT Skills ADA]]
 
 
-Impster Syndrome
+### Impster Syndrome
 -  [[Am I Faking]]
 
 
-EntitleDID to Life Conference Videos
+### EntitleDID to Life Conference Videos
 -  [[EntitleDID to Life Conferences]]
 
 
-
-Recommended Books can be found here: [[Recommended Books and Descriptions]]
+### Recommended Books can be found here
+- [[Recommended Books and Descriptions]]
