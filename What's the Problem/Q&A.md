@@ -13,7 +13,7 @@ Emotion Regulation Techniques & Workbooks
 	- What Emotions Do For You: [[Emotion Regulation 3]]
 	- [[Dialectical Behavior Therapy Skills Workbook]]
 	- [[Advanced Distress Tolerance Skills]]
-5. [[Communication & Recognizing Feelings Exercise]]
+5. [[Communication and Recognizing Feelings Exercise]]
 	- Dialogue
 	- Emotion
 	- Physical
@@ -34,4 +34,4 @@ EntitleDID to Life Conference Videos
 
 
 
-Recommended Books can be found here: [[Recommended Books & Descriptions]]
+Recommended Books can be found here: [[Recommended Books and Descriptions]]
